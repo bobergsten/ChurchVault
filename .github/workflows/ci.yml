@@ -43,6 +43,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: churchvault-${{ matrix.os }}
+          retention-days: 3 # stored files count against the account quota
           path: |
             dist/*.dmg
             dist/*.exe
